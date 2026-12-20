@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Meet someone new. A simple anonymous chat.">
+  <title>StrangerTalk — Meet someone new</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient a1"></div><div class="ambient a2"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">✳</span> stranger<span>talk</span></a>
+      <div class="top-note"><span class="live-dot"></span> A little less alone</div>
+    </header>
+
+    <section class="intro" id="intro">
+      <div class="eyebrow"><span>✦</span> RANDOM CONNECTIONS, REAL CONVERSATIONS</div>
+      <h1>Someone new.<br><em>Something unexpected.</em></h1>
+      <p class="sub">A fresh conversation is just one click away.<br>Stay anonymous, be kind, and see who you meet.</p>
+      <button class="primary start" id="startBtn">Find someone <span>↗</span></button>
+      <div class="trust-row"><span>◉ No profile needed</span><i></i><span>⌁ One-to-one chat</span><i></i><span>♡ Be respectful</span></div>
+    </section>
+
+    <section class="chat-card hidden" id="chatCard">
+      <div class="chat-head">
+        <div class="person"><div class="avatar" id="avatar">?</div><div><b id="peerName">Stranger</b><small id="status">Finding someone…</small></div></div>
+        <div class="chat-actions"><button class="icon-btn" id="reportBtn" title="Report stranger" aria-label="Report stranger">⚑</button><button class="next-btn" id="nextBtn">Next person ↗</button></div>
+      </div>
+      <div class="chat-body" id="chatBody">
+        <div class="system-message">You’re anonymous here. Say hello 👋</div>
+      </div>
+      <form class="composer" id="chatForm">
+        <input id="messageInput" maxlength="1000" autocomplete="off" placeholder="Write a message…" aria-label="Write a message" disabled>
+        <button class="send-btn" id="sendBtn" disabled aria-label="Send message">↑</button>
+      </form>
+      <div class="chat-foot"><span>🔒 Your name is not shown</span><span>Keep it kind. Keep it safe.</span></div>
+    </section>
+
+    <section class="safety">
+      <div class="safety-icon">♡</div><div><b>A good chat starts with respect.</b><p>Never share passwords, financial details, your address, or anything private. You can leave a conversation whenever you want.</p></div>
+    </section>
+    <footer>Made for the curious <span>✳</span> <small>StrangerTalk · A community prototype</small></footer>
+  </main>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
